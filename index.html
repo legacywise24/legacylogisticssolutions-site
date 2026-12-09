@@ -49,6 +49,10 @@
 .strip a{color:#dfc274;font-weight:700}
 .also{font-size:15px;color:#44536b;margin:0 0 18px}
 footer .powered{font-size:13px;color:#5a6a82}
+.btnrow{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:20px}
+.btn.dark{background:transparent;color:#0f2747;border:2px solid #0f2747}
+h2.sec{color:#0f2747;font-size:27px;margin:0 0 10px}
+.note{background:#fdf6e0;border:1px solid #d9b45b;border-radius:10px;padding:14px 18px;margin-top:14px}
 </style>
 </head>
 <body>
@@ -80,208 +84,173 @@ footer .powered{font-size:13px;color:#5a6a82}
 <header class="hero">
   <div class="wrap">
     <p class="eyebrow">Legacy Logistics Solutions, Inc.</p>
-    <h1>We Handle The Details.</h1>
-    <p class="lead">Transportation. Travel. Concierge. Experiences. Events. Procurement. Logistics.</p>
-    <p>One request. One coordinator. One solution.</p> <img class="hero-image" src="https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Times Square in New York City at dusk" style="display:block;width:min(100%,760px);height:auto;margin:0 auto 24px;border-radius:12px">
-    <div class="actions">
-      <a class="btn" href="experiences.html">Browse Experiences</a>
-      <a class="btn ghost" href="#procurement">Request Pricing</a>
-      <a class="btn ghost" href="tel:+19295155159">Call (929) 515-5159</a>
+    <h1>Legacy Logistics</h1>
+    <h2>Procurement. Delivery. Fulfillment.</h2>
+    <p><strong>One Call. One Schedule. One Invoice.</strong></p>
+    <p class="needs">Need something sourced?<br>
+    Need something delivered?<br>
+    Need it installed?<br>
+    Need it assembled?<br>
+    Need an old item removed?<br>
+    Need a group, a route, or a freight shipment moved?</p>
+    <p>Legacy Logistics coordinates every step so you don't have to.</p>
+    <p>Whether you are replacing an appliance, furnishing a rental property, supplying a contractor project, upgrading an office, managing a commercial project, or moving people and freight anywhere in the country, Legacy Logistics serves as your single point of accountability from start to finish.</p>
+    <div class="btnrow">
+      <a class="btn" href="https://tally.so/r/4a8EGd">Request a Quote</a>
+      <a class="btn alt" href="tel:+19295155159">Call (929) 515-5159</a>
+      <a class="btn alt" href="sms:+19295155159">Text (929) 515-5159</a>
     </div>
   </div>
 </header>
 
 <main class="wrap">
 
-  <!-- ONE divisions grid. Every division appears exactly once on this page. -->
-  <section class="panel" id="divisions"><span id="services" aria-hidden="true"></span>
-    <h2>Our Divisions</h2>
-    <p class="sub">One relationship, every division — start with the service you need. Each division has its own page with the full detail.</p>
-    <div class="grid">
-      <article class="card">
-        <h3>Transportation</h3>
-        <p>Coordinated group, airport and event travel through vetted, licensed carriers — nationwide. Airport service is provided by our partner GO Airlink: shared-ride shuttles and private car service to and from JFK, LaGuardia, and Newark airports.</p>
-        <p class="includes">Motorcoaches · minicoaches · shuttles · black car · airport &amp; cruise · executive</p>
-        <a href="transportation.html">Explore Transportation →</a> <a class="form-link" href="transportation.html#airport-service">Airport Service — GO Airlink →</a>
-      </article>
-      <article class="card">
-        <h3>Travel &amp; Experiences</h3>
-        <p>Hosted group trips and complete itineraries, booked start to finish.</p>
-        <p class="includes">Flights &amp; hotels · group travel · day trips · casino programs · Broadway &amp; Radio City · sporting events</p>
-        <a href="experiences.html">Explore Travel &amp; Experiences →</a>
-      </article>
-      <article class="card">
-        <h3>Concierge Services</h3>
-        <p>Executive and personal concierge — reservations, tickets, and VIP coordination, handled for you.</p>
-        <p class="includes">Proposal &amp; anniversary planning · custom requests · everyday coordination</p>
-        <a href="concierge.html">Explore Concierge Services →</a> <a class="form-link" href="https://tally.so/r/PR5vOe">Start a Concierge Request</a>
-      </article>
-      <article class="card">
-        <h3>Event Planning</h3>
-        <p>Celebrations and gatherings planned and coordinated end to end.</p>
-        <p class="includes">Weddings · corporate events · birthdays · anniversaries · holiday parties</p>
-        <a href="event-planning.html">Explore Event Planning →</a>
-      </article>
-      <article class="card">
-        <h3>Venue Procurement</h3>
-        <p>Meeting, banquet and event venues sourced around your needs, date, and budget.</p>
-        <a href="venue-procurement.html">Explore Venue Procurement →</a>
-      </article>
-      <article class="card">
-        <h3>Corporate Services</h3>
-        <p>Business travel, meetings and vendor coordination in one place.</p>
-        <a href="corporate-services.html">Explore Corporate Services →</a>
-      </article>
-      <article class="card">
-        <h3>College &amp; Relocation Services</h3>
-        <p>Campus moves, student travel and relocation coordination.</p>
-        <p class="includes">College move-in / move-out · relocations · move management · project coordination</p>
-        <a href="college-relocation.html">Explore College &amp; Relocation →</a>
-      </article>
-      <article class="card">
-        <h3>Trade Show &amp; Signage</h3>
-        <p>Displays, signage and booth support coordinated for your show.</p>
-        <a href="trade-show-signage.html">Explore Trade Show &amp; Signage →</a>
-      </article>
-      <article class="card">
-        <h3>Municipal Services</h3>
-        <p>Compliance, property and vendor coordination for municipalities.</p>
-        <p class="includes">Includes <a href="property-logistics.html">Property Logistics</a> and <a href="sanitation-compliance.html">Sanitation &amp; Bin Compliance</a></p>
-        <a href="municipal-services.html">Explore Municipal Services →</a>
-      </article>
+<section id="procurement">
+  <h2 class="sec">Our Service Pillars</h2>
+  <div class="grid">
+    <div class="card">
+      <p class="tag">Pillar 1</p>
+      <h3>Procurement Services — "We Buy It For You"</h3>
+      <p>Need something but don't know where to buy it, who to trust, or how to get it delivered? We research products, compare options and vendors, coordinate the purchase, and plan delivery and installation. Appliances, furniture, mattresses, electronics, office equipment, fitness equipment, outdoor products, and specialty purchases — residential and commercial.</p>
     </div>
-    <p class="also">Also coordinated: <a href="crunch-time-courier.html">Courier &amp; Delivery — Crunch Time Courier</a> · <a href="travel-agency.html">Travel Agency Services</a> · Group buying for member organizations — details through your organization, rates never published (<a href="https://tally.so/r/yXN0vW?utm_source=website&amp;utm_medium=intake-link&amp;source_page=index">ask about group buying</a>).</p>
-  </section>
-
-  <!-- Experiences: one strip, trips live on their own pages -->
-  <section class="strip" id="experiences-strip">
-    <h2>Experiences</h2>
-    <p>Join One Of Our Experiences — or Build Your Own Experience. Hosted group trips, casino programs, Broadway and Radio City, and seasonal excursions, booked right here through Legacy Logistics.</p>
-    <p><a href="experiences.html">See trips booking now →</a> &nbsp;·&nbsp; <a href="book.html">Book a Trip →</a></p>
-  </section>
-
-  <!-- ONE procurement grid. Every category appears exactly once; signage merged. -->
-  <section class="panel" id="procurement"><span id="request-pricing" aria-hidden="true"></span>
-    <h2>Procurement &amp; Sourcing</h2>
-    <p class="sub">Choose a category to explore it, then request pricing for current availability and a written quote. Every price is quoted per written request — no public price lists. Products pass through at sourced cost; Legacy Wise earns a service fee.</p>
-    <div class="grid">
-      <article class="card">
-        <h3>Office Supplies</h3>
-        <p>Paper, ink and toner, office consumables, stationery, and shipping and mailroom supplies.</p>
-        <a href="logistics-office-paper-breakroom.html">Explore</a>
-        <a class="form-link" href="https://tally.so/r/EqKp94?utm_source=website&amp;utm_medium=intake-link&amp;source_page=index">Request Pricing</a>
-      </article>
-      <article class="card">
-        <h3>Snack &amp; Break Room</h3>
-        <p>Coffee, refreshments, and break room essentials for your office, team, or gathering.</p>
-        <a href="logistics-snack-break-room.html">Explore</a>
-      </article>
-      <article class="card">
-        <h3>Equipment</h3>
-        <p>Equipment sourced around your specifications, quantities, and delivery needs.</p>
-        <a href="logistics-equipment.html">Explore</a>
-      </article>
-      <article class="card">
-        <h3>Office Furniture</h3>
-        <p>Desks, seating, conference and reception furniture, and storage — one written quote covering furniture, freight, and delivery/installation coordination.</p>
-        <a href="logistics-office-furniture.html">Explore</a>
-      </article>
-      <article class="card">
-        <h3>Facility &amp; Janitorial</h3>
-        <p>Facility and janitorial supplies for offices, properties, and shared spaces.</p>
-        <a href="logistics-facility-janitorial.html">Explore</a>
-      </article>
-      <article class="card">
-        <h3>Software</h3>
-        <p>Software sourced around your needs, users, and requirements.</p>
-        <a href="logistics-software.html">Explore</a>
-      </article>
-      <article class="card">
-        <h3>Digital Signage &amp; Commercial Technology</h3>
-        <p>Managed digital signage for menu boards, lobbies, retail and staff communications — screens sourced, installation coordinated, content kept current — plus commercial technology for businesses and properties.</p>
-        <a href="logistics-digital-signage.html">Explore</a>
-      </article>
-      <article class="card">
-        <h3>Print, Apparel, Signs &amp; Branded Products</h3>
-        <p>Print, apparel, signs, and branded items for business, celebrations, and group experiences.</p>
-        <a href="logistics-print-apparel-branded-products.html">Explore</a>
-        <a class="form-link" href="https://tally.so/r/1WX8dO?utm_source=website&amp;utm_medium=intake-link&amp;source_page=index">Request Pricing</a>
-      </article>
-      <article class="card">
-        <h3>Officials, Teams &amp; Clubs</h3>
-        <p>Uniforms, apparel, and gear for officials, teams, clubs, and leagues.</p>
-        <a href="logistics-officials-teams-clubs.html">Explore</a>
-        <a class="form-link" href="https://tally.so/r/gba2LP?utm_source=website&amp;utm_medium=intake-link&amp;source_page=index">Request Pricing</a>
-      </article>
-      <article class="card">
-        <h3>Custom RFP / Multi-Product</h3>
-        <p>One request for multiple products or a custom sourcing project — tell us what you need and we will source it for you. Vehicles and vendor sourcing included.</p>
-        <a href="logistics-custom-rfp.html">Explore</a>
-        <a class="form-link" href="https://tally.so/r/1WX8OW?utm_source=website&amp;utm_medium=intake-link&amp;source_page=index">Request Pricing</a>
-      </article>
-<article class="card">
-<h3>Auto Brokerage</h3>
-<p>New vehicles sourced and negotiated for the buyer — plus client-sourced used cars, boats, RVs, powersports, equipment and fleets.</p>
-<a href="logistics-auto-brokerage.html">Explore</a>
-</article>
-</div>
-
-<h3 style="color:#0f2747;margin:6px 0 10px">How it works</h3>
-    <ol class="steps">
-      <li><strong>1. Submit your request</strong>Tell us what you need, including quantities and any custom details.</li>
-      <li><strong>2. We source it</strong>Legacy Logistics sources each request individually, at the lowest net cost it can obtain.</li>
-      <li><strong>3. You receive a written quote</strong>Confirm current pricing, terms, and availability before you commit.</li>
-      <li><strong>4. Approve and prepay</strong>Procurement, vendor coordination, and local delivery are scheduled when your order is confirmed.</li>
-    </ol>
-    <p class="also">All orders are prepaid before procurement or production. Customization, design, embroidery and printing are quoted separately when applicable, and customized production begins only after payment and proof approval. Local delivery is scheduled for Monday or Tuesday when confirmed; carrier shipping is quoted where appropriate.</p>
-    <p class="also"><strong>Cooperative purchasing:</strong> eligible organizations — nonprofits, schools, churches, and public agencies — can use pre-competed contracts (for example, through programs like OMNIA Partners) instead of running their own bid. We set up and manage the sourcing; eligibility is confirmed for your organization before anything is promised.</p>
-  </section>
-
-  <!-- Contracts & Bids: one block only -->
-  <section class="panel" id="contracts">
-    <h2>Transportation Contracts &amp; Bids</h2>
-    <p class="sub">Some transportation isn't a one-time trip — it's every day, on a schedule. We bid on and provide contracted daily and recurring service nationwide, through licensed, insured carriers.</p>
-    <div class="grid">
-      <article class="card">
-        <h3>School Transportation</h3>
-        <p>Daily yellow-bus routes, plus athletics, field trips, and charters.</p>
-      </article>
-      <article class="card">
-        <h3>Recurring Motorcoach Service</h3>
-        <p>Employee and campus shuttles, senior and community routes, scheduled group movements.</p>
-      </article>
-      <article class="card">
-        <h3>Bids, RFPs &amp; Cost Reviews</h3>
-        <p>We respond to bid requests and RFPs for term contracts — and review your current contract line by line.</p>
-      </article>
+    <div class="card">
+      <p class="tag">Pillar 2</p>
+      <h3>Property Management Fulfillment</h3>
+      <p>Fast solutions for property managers, landlords, and real estate investors: emergency appliance replacement, turnover services, and rental property setup. Procurement, delivery coordination, installation coordination, and haul-away — one point of accountability instead of four separate vendors.</p>
     </div>
-    <p class="also">Putting transportation out to bid — or your current provider isn't holding up? Send us the bid, or talk to us before it posts.<br>
-    <a href="transportation-contracts.html">Transportation Contracts, Handled →</a> · <a href="https://tally.so/r/6DjNqe">Request a contract quote</a> · <a href="tel:+19295155159">(929) 515-5159</a></p>
-  </section>
-
-  <!-- Who we serve: once -->
-  <section class="panel" id="who-we-serve">
-    <h2>Who We Serve</h2>
-    <div class="grid">
-      <article class="card"><h3>Small Businesses</h3><p>Coordination, sourcing and procurement support — from everyday supplies to custom and branded orders.</p></article>
-      <article class="card"><h3>Property Owners &amp; Managers</h3><p>Supplies, equipment, and facility support for the properties you own or manage.</p></article>
-      <article class="card"><h3>Nonprofits, Senior Centers &amp; Churches</h3><p>Sourcing and procurement, including cooperative purchasing where eligible.</p></article>
-      <article class="card"><h3>Teams, Clubs &amp; Leagues</h3><p>Uniforms, apparel, gear, and travel — sourced and coordinated in one request.</p></article>
+    <div class="card">
+      <p class="tag">Pillar 3</p>
+      <h3>Business Procurement &amp; Fulfillment</h3>
+      <p>Products, equipment, delivery, and installation — handled. We help businesses source, acquire, deliver, assemble, install, and deploy what they need: office furniture, commercial appliances, equipment, fixtures, and technology, from a single item to a full office setup or multi-location deployment.</p>
     </div>
-  </section>
+    <div class="card">
+      <p class="tag">Supporting Service</p>
+      <h3>Contractor Fulfillment</h3>
+      <p>Product sourcing, material pickup, and jobsite deliveries for HVAC, plumbing, electrical, construction, and property maintenance professionals — including emergency equipment and same-day material pickup.</p>
+    </div>
+    <div class="card">
+      <p class="tag">Supporting Service</p>
+      <h3>White Glove Projects</h3>
+      <p>Some jobs aren't a delivery — they're a project. Apartment furnishing, office and medical office setups, fitness equipment installation, outdoor living projects, and commercial improvements, coordinated end to end: procurement, delivery, assembly, installation, packaging removal, and haul-away coordination.</p>
+    </div>
+    <div class="card">
+      <p class="tag">Coordination</p>
+      <h3>Delivery, Installation &amp; Haul-Away Coordination</h3>
+      <p>Every engagement can include delivery coordination, installation coordination, assembly coordination, and haul-away coordination — plus project management on every job that needs it.</p>
+    </div>
+  </div>
+</section>
 
-  <section class="wrap cta" style="padding:0 0 8px">
-    <h2>Not sure where to start?</h2>
-    <p>Start with Request Pricing — or call us and we will point you to the right request.</p>
-    <p><a class="btn" href="logistics-custom-rfp.html">Request Pricing</a> <a class="btn ghost" href="tel:+19295155159" style="color:#0f2747;border-color:#0f2747">Call (929) 515-5159</a></p>
-    <p>Email: <a href="mailto:michael@legacylogisticssolutions.us">michael@legacylogisticssolutions.us</a></p>
-  </section>
+<section>
+  <h2 class="sec">Service Packages</h2>
+  <p>Every job is quoted as one package, so you see the full picture before anything starts:</p>
+  <div class="grid">
+    <div class="card">
+      <h3>Delivery Only</h3>
+      <p>Pickup and delivery.</p>
+    </div>
+    <div class="card">
+      <h3>Delivery Plus</h3>
+      <p>Pickup, delivery, and placement.</p>
+    </div>
+    <div class="card">
+      <h3>Delivery + Setup</h3>
+      <p>Pickup, delivery, placement, and assembly coordination.</p>
+    </div>
+    <div class="card">
+      <h3>White Glove</h3>
+      <p>Procurement, delivery, assembly, installation, packaging removal, haul-away coordination, and project completion.</p>
+    </div>
+  </div>
+</section>
 
-  <section class="wrap cta" style="padding:0 0 8px">
-    <h2>Sourcing &amp; procurement updates</h2>
-    <p>New programs, group-buying openings, and audit opportunities — by email.</p>
-    <p><a class="btn" href="https://tally.so/r/WJrdea?utm_source=website&amp;utm_medium=site-block&amp;source_page=index">Join the List</a></p>
-  </section>
+<section>
+  <h2 class="sec">Transportation Coordination — Nationwide</h2>
+  <p>Legacy Logistics is one transportation resource connecting businesses, institutions, organizations, and individuals with qualified, licensed, and insured transportation providers — nationwide.</p>
+  <ul>
+    <li>Motorcoach charter coordination</li>
+    <li>School bus transportation procurement</li>
+    <li>Corporate and employee shuttle programs</li>
+    <li>Executive, group, and event transportation</li>
+    <li>Government transportation contracts</li>
+    <li>Commercial and expedited freight coordination</li>
+    <li>Cargo van, Sprinter van, and box truck transportation</li>
+    <li>Palletized shipments and heavy equipment transportation</li>
+    <li>Dedicated transportation routes</li>
+    <li>Fleet administration and transportation vendor procurement</li>
+    <li>Transportation consulting</li>
+  </ul>
+  <p>Group trips and hosted experiences continue under this division as well — hosted day trips, casino programs, and group travel, booked start to finish.</p>
+  <div class="btnrow" style="justify-content:flex-start">
+    <a class="btn" href="https://tally.so/r/4a8EGd">Request a Transportation Quote</a>
+  </div>
+</section>
+
+<section class="strip" id="experiences-strip">
+  <h2>Experiences</h2>
+  <p>Join One Of Our Experiences — or Build Your Own Experience. Hosted group trips, casino programs, Broadway and Radio City, and seasonal excursions, booked right here through Legacy Logistics.</p>
+  <p><a href="experiences.html">See trips booking now →</a> &nbsp;·&nbsp; <a href="book.html">Book a Trip →</a></p>
+</section>
+
+<section>
+  <h2 class="sec">We Handle the Entire Project</h2>
+  <p>You tell us what you need. We source it. We purchase it. We deliver it. We install it. We assemble it. We haul away the old item. One point of contact.</p>
+  <ol class="steps">
+    <li><strong>Discovery Consultation</strong> — tell us what you need handled.</li>
+    <li><strong>Product Research</strong> — we compare options, vendors, and pricing.</li>
+    <li><strong>Vendor Selection</strong> — we choose the right source for the job.</li>
+    <li><strong>Procurement Recommendation</strong> — one quote: product, delivery, installation, haul-away.</li>
+    <li><strong>Delivery Coordination</strong> — scheduled, tracked, confirmed.</li>
+    <li><strong>Installation Coordination</strong> — installers and assemblers booked and managed.</li>
+    <li><strong>Project Completion</strong> — one invoice. Done.</li>
+  </ol>
+</section>
+
+<section>
+  <h2 class="sec">Who We Serve</h2>
+  <ul>
+    <li><strong>Homeowners &amp; Renters</strong> — Procurement Services</li>
+    <li><strong>Landlords &amp; Property Managers</strong> — Property Management Fulfillment</li>
+    <li><strong>Businesses &amp; Professional Offices</strong> — Business Procurement &amp; Fulfillment</li>
+    <li><strong>Contractors</strong> — Contractor Fulfillment</li>
+    <li><strong>Projects of Any Size</strong> — White Glove Projects</li>
+    <li><strong>Groups, Institutions &amp; Agencies</strong> — Transportation Coordination</li>
+  </ul>
+</section>
+
+<section>
+  <h2 class="sec">Need a Courier? That's Crunch Time.</h2>
+  <p>Same-day, scheduled, and last-mile courier delivery is handled by <strong>Crunch Time Courier, Inc.</strong> — its own company in the Legacy Wise family, serving Staten Island, New York City, and New Jersey.</p>
+  <p>Crunch Time handles documents, packages, and business deliveries of every size — Standard (up to 50 lbs), Heavy (51–100 lbs), Oversized (101–200 lbs), and Specialty (over 200 lbs or special equipment) — plus scheduled and recurring routes, rush delivery, merchant delivery support, and nationwide shipping tendered through FedEx, UPS, and freight carriers.</p>
+  <p>Palletized freight, specialized trucking, and complex freight coordination come back to Legacy Logistics — the two companies refer work to each other, so one call reaches both.</p>
+  <div class="btnrow" style="justify-content:flex-start">
+    <a class="btn" href="https://crunchtimecourier.com/services.html">Crunch Time Courier Services</a>
+    <a class="btn dark" href="https://tally.so/r/OQzrdp">Request a Courier Quote</a>
+  </div>
+</section>
+
+<section>
+  <h2 class="sec">What We Are — and Are Not</h2>
+  <p>Legacy Logistics is <strong>not</strong> a trucking company. Not a moving company. Not an appliance store.</p>
+  <p>Legacy Logistics <strong>is</strong> your procurement, fulfillment, delivery coordination, installation coordination, assembly coordination, haul-away coordination, transportation coordination, and project management company — the trusted coordinator who handles everything, so you never have to coordinate retailers, installers, assemblers, delivery companies, haul-away companies, carriers, or contractors yourself.</p>
+</section>
+
+<section>
+  <h2 class="sec">Service Area</h2>
+  <p><strong>Procurement &amp; fulfillment:</strong> Staten Island · Brooklyn · Queens · Manhattan · Bronx · Long Island · New Jersey (Union, Middlesex, Monmouth, Ocean, Essex &amp; Hudson Counties).</p>
+  <p><strong>Transportation coordination:</strong> Nationwide, through our qualified carrier and vendor network.</p>
+  <p><strong>Same-day courier:</strong> Staten Island, New York City, and New Jersey through Crunch Time Courier, Inc.</p>
+</section>
+
+<section>
+  <h2 class="sec">"I Need This Handled."</h2>
+  <p>That's all you have to say.</p>
+  <div class="btnrow" style="justify-content:flex-start">
+    <a class="btn" href="https://tally.so/r/4a8EGd">Request a Quote</a>
+    <a class="btn dark" href="tel:+19295155159">Call (929) 515-5159</a>
+    <a class="btn dark" href="sms:+19295155159">Text (929) 515-5159</a>
+  </div>
+</section>
 
 <section class="panel" id="about">
 <p class="eyebrow">About</p>
