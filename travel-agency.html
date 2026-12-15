@@ -43,6 +43,7 @@
 <h2>Airport rides you can book yourself</h2><p>Enter your trip details to check available rides and prices and book online with GO Airlink for JFK, LaGuardia or Newark. The portal shows vehicle choices by trip, including select vans or Sprinter limos where available. For minibuses, motorcoaches and custom group rides, <a href="transportation.html#airport-service">request a separate quote</a>.</p><p><a class="btn" href="https://transportation.legacywiseadvisors.com/">Book an Airport Ride with GO Airlink</a></p></section>
 <section class="panel">
 <h2>Book only what you need</h2>
+<p><strong>Don’t see the trip or experience you’re looking for?</strong> Tell us what you have in mind. We can often put it together for you, whether it’s one activity or the whole trip. <a href="travel-agency.html?scope=package#travel-request">Request a Custom Trip or Experience</a>.</p>
 <p>Already have flights? Ask for a hotel, airport rides or attraction tickets. Already have lodging? We can quote airfare on its own. If you want several pieces coordinated together, tell us which ones and we’ll build the quote around them.</p>
 <p>Prefer to research and book yourself? <a href="https://legacytravelplanning.com/">Book Your Own Trip</a> opens our full travel website. For self-service cruise and hotel browsing, you can also use the <a href="https://legacytravelplanning.com/advanced-travel-search/">advanced travel search</a>.</p>
 </section>
@@ -161,6 +162,7 @@
       + encodeURIComponent('Legacy Travel Planning quote request')
       + '&body=' + encodeURIComponent(lines.join('\n'));
   });
+  if (new URLSearchParams(location.search).get('scope') === 'package') scope.value = 'package';
   sync();
   form.hidden = false;
   get('scope-fallback-details').hidden = true;
